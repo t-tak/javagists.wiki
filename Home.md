@@ -1,6 +1,7 @@
 Design Patterns in Java 
 
 Here is an index of the design Pattern tutorials that can be found on [JavaGists](https://www.javagists.com)
+
 [Introduction to Design Patterns](https://www.javagists.com/introduction-design-patterns)
 
 * [Creational Patterns](https://www.javagists.com/understanding-creational-design-patterns)
