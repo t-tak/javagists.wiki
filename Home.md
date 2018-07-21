@@ -13,8 +13,16 @@ Here is an index of the design Pattern tutorials that can be found on [JavaGists
 * Structural Patterns
     1. [Facade Design Pattern](https://www.javagists.com/facade-design-pattern)
     2. [Decorator Design Pattern ](https://www.javagists.com/decorator-design-pattern)
+    3. [Adapter Design Pattern ](https://www.javagists.com/adapter-design-pattern)
+    4. [Proxy Design Pattern ](https://www.javagists.com/proxy-design-pattern-with-examples)
+    5. [Bridge Design Pattern ](https://www.javagists.com/bridge-design-pattern)
+    6. [Flyweight Design Pattern ](https://www.javagists.com/what-is-flyweight-design-pattern)
 * Behavioral Patterns
-    1. Comming Soon
+    1. [Strategy Design Pattern](https://www.javagists.com/strategy-design-pattern)
+    2. [Command Design Pattern ](https://www.javagists.com/command-pattern-java-examples)
+    3. [Visitor Design Pattern ](https://www.javagists.com/java-visitor-design-pattern)
+* Miscellaneous Design Patterns
+    1. [Dependency Injection Design Pattern](https://www.javagists.com/dependency-injection-design-pattern)
 
 
 * 
